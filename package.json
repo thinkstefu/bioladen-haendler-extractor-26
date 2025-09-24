@@ -1,0 +1,14 @@
+{
+  "name": "bioladen-haendler-extractor",
+  "version": "4.0.1",
+  "type": "module",
+  "description": "Apify Actor: Extrahiert Bioladen-Händler (Bioläden, Marktstände, Lieferservice) per PLZ+50km und sammelt Details aus den Modals.",
+  "main": "main.js",
+  "scripts": {
+    "start": "node main.js"
+  },
+  "dependencies": {
+    "apify": "^3.4.5",
+    "playwright": "^1.46.1"
+  }
+}
